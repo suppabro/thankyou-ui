@@ -1,65 +1,63 @@
 <!DOCTYPE html>
-
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Signup Success</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
-<style>
-      .material-symbols-outlined {
-        font-variation-settings:
-        'FILL' 1,
-        'wght' 400,
-        'GRAD' 0,
-        'opsz' 24
-      }
-    </style>
-<script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "primary": "#137fec",
-              "background-light": "#f6f7f8",
-              "background-dark": "#101922",
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Email Confirmed - Sales Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <script>
+        // Use the same theme as the main app
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3B82F6", // Main blue color
+                        "background-dark": "#1E293B", // Dark slate background
+                        "card-dark": "#334155", // Lighter slate for cards
+                        "text-primary-dark": "#F8FAFC", // Brightest text (off-white)
+                        "text-secondary-dark": "#94A3B8", // Muted slate text
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                     borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                    },
+                },
             },
-            fontFamily: {
-              "display": ["Inter", "sans-serif"]
-            },
-            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
-          },
-        },
-      }
+        }
     </script>
-<style>
-    body {
-      min-height: max(884px, 100dvh);
-    }
-  </style>
-  </head>
-<body class="bg-background-light dark:bg-background-dark font-display">
-<div class="relative flex h-screen w-full flex-col items-center justify-center bg-background-light dark:bg-background-dark p-4 group/design-root overflow-hidden">
-<div class="flex flex-col items-center justify-center gap-6">
-<div class="relative flex h-48 w-48 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20">
-<div class="absolute h-32 w-32 rounded-full bg-primary/20 dark:bg-primary/30 animate-ping"></div>
-<span class="material-symbols-outlined text-8xl text-primary">
-                    check_circle
-                </span>
-</div>
-<div class="text-center">
-<h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-50">You're all set!</h1>
-<p class="mt-2 text-base font-normal text-slate-600 dark:text-slate-400">Let's get you started on your journey.</p>
-</div>
-</div>
-<div class="absolute bottom-8 w-full px-4">
-<div class="flex justify-center w-full">
-<button class="flex min-w-[84px] w-full max-w-md cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-slate-50 text-base font-bold leading-normal tracking-[0.015em] transition-transform active:scale-95">
-<span class="truncate">Continue</span>
-</button>
-</div>
-</div>
-</div>
-</body></html>
+    
+    <style>
+        body {
+            background-color: #1E293B; /* Dark slate background */
+            font-family: 'Manrope', "Noto Sans", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display text-text-primary-dark min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-card-dark rounded-xl p-8 shadow-lg max-w-sm w-full text-center">
+        <h1 class="text-2xl font-bold mb-4">Email Confirmed!</h1>
+        
+        <p class="text-text-secondary-dark mb-6">
+            Thank you for verifying your email address. You can now log in to the Sales Dashboard.
+        </p>
+        
+        <a href="https://suppabro.github.io/Weatg/"  class="inline-block bg-primary text-background-dark font-bold py-3 px-6 rounded-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-dark">
+            Go to Login
+        </a>
+        
+        <p class="text-xs text-text-secondary-dark mt-8">
+            © 2025 Sales Dashboard
+        </p>
+    </div>
+
+</body>
+</html>
